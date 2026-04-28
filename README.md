@@ -1,7 +1,7 @@
 # MedVoice 🎙️
 ### AI-Powered Pharmaceutical Pronunciation Trainer
 
-> Built as a technical demo for [SynthioLabs](https://synthiolabs.com) — solving one of their stated engineering challenges: real-time voice evaluation for complex medical terminology.
+> Built as a technical demo for [SynthioLabs](https://synthiolabs.com)  solving one of their stated engineering challenges: real-time voice evaluation for complex medical terminology.
 
 ---
 
